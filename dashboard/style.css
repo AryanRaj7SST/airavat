@@ -8,3 +8,83 @@
 .ensemble-heading {display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px}
 .ensemble-heading h3 {margin: 0}
 #ensemble-exceedance {margin-top: 12px}
+
+.intro {
+  margin: 24px 0;
+  padding: clamp(20px, 3vw, 38px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: radial-gradient(ellipse at top right, #203e40, transparent 65%), var(--panel);
+}
+
+.intro h1 {
+  margin-top: 0;
+}
+
+.intro-copy .muted {
+  max-width: 65ch;
+}
+
+.resolution {
+  flex-shrink: 0;
+  min-width: 0;
+  gap: 5px;
+}
+
+.resolution strong {
+  font-size: 24px;
+  font-variant-numeric: tabular-nums;
+}
+
+.control-section h2 {
+  font-weight: 600;
+}
+
+.button-row + button {
+  margin-top: 8px;
+}
+
+.comparison-heading h2 {
+  margin-bottom: 6px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.maps .map-card {
+  border-top: 2px solid var(--map-accent);
+}
+
+.map-card-prime { --map-accent: var(--teal); }
+.map-card-branch { --map-accent: var(--amber); }
+.map-card-difference { --map-accent: var(--purple); }
+
+.maps .map-title h3 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.maps .map-title > span {
+  color: var(--map-accent);
+  font-size: 9px;
+}
+
+.brand:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 4px;
+}
+
+@media (max-width: 540px) {
+  .intro {
+    margin: 16px 0;
+  }
+
+  .result-toolbar .inline-field {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .result-toolbar select {
+    flex: 1 1 140px;
+    min-width: 0;
+  }
+}
